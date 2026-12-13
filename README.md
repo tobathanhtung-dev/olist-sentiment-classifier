@@ -2,6 +2,8 @@
 
 A Streamlit application for classifying Brazilian Portuguese e-commerce reviews into three sentiment categories: negative, neutral, and positive.
 
+**Live application:** [Open the Image Classifier](https://olist-sentiment-classifier.streamlit.app/)
+
 ## Models
 
 This project compares two machine-learning approaches:
