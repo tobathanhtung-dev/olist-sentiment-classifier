@@ -1,27 +1,112 @@
-# App de sentimento (Olist)
+\# Olist Sentiment Classifier
 
-Modelo principal: BERTimbau com fine-tuning. Comparação: TF-IDF + Regressão Logística.
 
-## 1. Gerar os modelos
-Abra `exportar_modelo.ipynb` no Google Colab (GPU T4), execute tudo e baixe `modelo_streamlit.zip`.
-Extraia o ZIP nesta pasta, substituindo o `requirements.txt`:
 
-    app.py
-    requirements.txt
-    modelo/
-      bertimbau/
-      tfidf_logreg.joblib
-      metadata.json
+A Streamlit application for classifying Brazilian Portuguese e-commerce reviews into three sentiment categories: negative, neutral, and positive.
 
-## 2. Rodar localmente
-    python -m venv .venv
-    source .venv/bin/activate        # Windows: .venv\Scripts\activate
-    pip install -r requirements.txt
-    streamlit run app.py
 
-Se a versão do Python local não tiver os pacotes nas versões fixadas, use a mesma versão do Python do Colab.
 
-## 3. Hospedar (opcional)
-Envie os pesos ao Hugging Face (seção 6 do notebook) e defina `HF_REPO=seu-usuario/olist-sentimento`
-(e `HF_TOKEN`, se o repositório for privado) nas variáveis ou *secrets* do serviço. Não envie a pasta `modelo/` ao GitHub.
-O modelo ocupa centenas de MB de memória; planos gratuitos podem não comportar.
+\## Models
+
+
+
+This project compares two machine-learning approaches:
+
+
+
+\- \*\*BERTimbau:\*\* A Portuguese BERT model fine-tuned for sentiment classification.
+
+\- \*\*TF-IDF + Logistic Regression:\*\* A traditional machine-learning baseline.
+
+
+
+\## Features
+
+
+
+\- Single-review sentiment classification.
+
+\- Comparison between both models.
+
+\- Prediction probabilities.
+
+\- LIME-based prediction explanations.
+
+\- Batch classification using CSV files.
+
+\- Downloadable classification results.
+
+
+
+\## Technologies
+
+
+
+\- Python
+
+\- Streamlit
+
+\- PyTorch
+
+\- Hugging Face Transformers
+
+\- Scikit-learn
+
+\- LIME
+
+
+
+\## Model Hosting
+
+
+
+The trained models are hosted separately on Hugging Face.
+
+
+
+\## Running Locally
+
+
+
+Install the dependencies:
+
+
+
+```bash
+
+pip install -r requirements.txt
+
+```
+
+
+
+Configure the Hugging Face repository identifier using the `HF\\\_REPO` environment variable.
+
+
+
+Then run:
+
+
+
+```bash
+
+streamlit run app.py
+
+```
+
+
+
+\## Dataset
+
+
+
+The project uses the Brazilian E-Commerce Public Dataset by Olist.
+
+
+
+\## Academic Project
+
+
+
+Developed as part of an introductory Artificial Intelligence course.
+
