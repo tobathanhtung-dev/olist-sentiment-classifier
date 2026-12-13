@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights and training artifacts
+modelo/
+checkpoints/
+*.safetensors
+*.joblib
+*.bin
+
+# Secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store

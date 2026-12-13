@@ -1,0 +1,10 @@
+# Substitua por aquele gerado pelo exportar_modelo.ipynb (versões exatas do treino)
+torch
+transformers
+scikit-learn
+joblib
+numpy
+streamlit
+lime
+pandas
+huggingface_hub
