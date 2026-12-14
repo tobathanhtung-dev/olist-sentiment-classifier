@@ -8,7 +8,7 @@ The project uses the Brazilian E-Commerce Public Dataset by Olist to classify cu
 - **Neutral**
 - **Positive**
 
-**Live application:** [Open the Image Classifier](https://olist-sentiment-classifier.streamlit.app/)
+**Live application:** [Open the Sentiment Classifier](https://olist-sentiment-classifier.streamlit.app/)
 
 ## Application
 
